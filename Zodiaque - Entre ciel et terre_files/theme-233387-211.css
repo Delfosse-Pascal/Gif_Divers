@@ -1,0 +1,314 @@
+#body {
+	margin: 0;
+	color: #ffffff;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 18px;
+	text-align: center;
+	background-image: url("http://ekladata.com/GHnmE3o6R4W7OltDBNrJGH-Jqtg.png");
+}a{
+	color: #ffffff;
+	font-weight: normal;
+	font-style: normal;
+	text-decoration: none;
+	font-variant: normal;
+}a:hover,a:active,a:focus{
+	font-weight: normal;
+	font-style: normal;
+	text-decoration: underline;
+	font-variant: normal;
+	color: #ffffff;
+}#background{
+	width: 1300px;
+	overflow: hidden;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url("http://ekladata.com/GHnmE3o6R4W7OltDBNrJGH-Jqtg.png");
+}#header{
+	height: 459px;
+	position: relative;
+	margin-top: 0;
+	margin-left: 0;
+	margin-right: 0;
+	background-image: url("http://ekladata.com/MH9y5VpMxpUgF6G-S96roUJT-P4.png");
+	background-repeat: no-repeat;
+	background-attachment: scroll;
+	background-position: center top;
+}#titre_header{
+	position: absolute;
+	top: 43px;
+	left: 166px;
+}#titre_header a{
+	color: #ffffff;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 2px;
+	text-align: center;
+}#slogan_header{
+	position: absolute;
+	color: #ffffff;
+	font-size: 1px;
+	font-family: Tahoma, Geneva, sans-serif;
+	text-align: right;
+	top: 286px;
+	left: 1070px;
+}#menu1_float{
+	float: left;
+}#menu1{
+	width: 271px;
+	margin-top: 20px;
+	margin-left: 20px;
+	border-top: 2px dotted #7b7b7b;
+	border-right: 2px dotted #7b7b7b;
+	border-bottom: 2px dotted #7b7b7b;
+	border-left: 2px dotted #7b7b7b;
+}#menu2_float{
+	display: none;
+}#menu2{
+	width: 200px;
+	margin-top: 20px;
+	background-image: url("http://ekladata.com/d0XDNw34ljY9Dg4PAz7cRHu01BU.jpg");
+}#content{
+	margin-left: 295px;
+	margin-right: 15px;
+	margin-top: 20px;
+}* html #content{
+	margin-left: 292px;
+	margin-right: 15px;
+}* html #menu1_float{
+	margin-right: -3px;
+}
+
+* html #menu2_float {
+}#footer{
+	clear: both;
+	overflow: hidden;
+	text-align: center;
+	height: 39px;
+	margin-top: 0;
+	padding-top: 15px;
+}.ulmodule_menu{list-style-type:none;margin:0;padding:0;}#menu1 .module_menu_titre{
+	height: 27px;
+	margin-right: 25px;
+	color: #ffffff;
+	margin-left: 20px;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	font-size: 20px;
+	text-align: center;
+	font-weight: bold;
+	font-style: normal;
+	text-decoration: none;
+	font-variant: small-caps;
+	padding: 3px 0px 0px;
+}#menu2 .module_menu_titre{position:relative;padding-left:5px;height:15px;padding-top:5px;font-weight:bold;font-style:normal;text-decoration:none;font-variant:normal;padding-bottom:4px;color:black;margin-left:10px;background-color:#DDD;margin-right:8px;}#menu1 .module_menu_contenu{
+	padding: 10px 10px;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 12px;
+	margin: 5px 22px 5px 15px;
+	text-align: center;
+	color: #ffffff;
+	border-bottom: 2px dotted #626262;
+}#menu2 .module_menu_contenu{margin-bottom:15px;margin-left:10px;margin-right:9px;padding:5px 5px;}
+
+#menu1 a {}
+
+#menu1 a:hover, #menu1 a:active, #menu1 a:focus {
+}
+
+#menu2 a {}
+
+#menu2 a:hover, #menu2 a:active, #menu2 a:focus {}.module_menu_contenu_block{overflow:hidden;width:100%;}.module_menu_contenu p{margin:0;}.module_menu_contenu ul{list-style-type:none;margin:0;padding:0;}#menu1_top{
+	overflow: hidden;
+	height: 12px;
+}#menu1_bottom{
+	overflow: hidden;
+	height: 30px;
+}#menu2_top{overflow:hidden;height:30px;background-image:url("http://ekladata.com/nxLyjGu6WBR90Oyhm-rYZHvUhUM.jpg");}#menu2_bottom{overflow:hidden;height:30px;background-image:url("http://ekladata.com/ve3B920DvadvYi-0xhdEmsmQ8eM.jpg");}.ulmodules{list-style-type:none;margin:0;padding:0;}.module_titre{
+	position: relative;
+	padding: 25px 17px 10px 20px;
+	margin: 0px 0px;
+}.module_titre_contenu{
+	margin: 0;
+	height: 48px;
+}.module_titre_contenu,.module_titre_contenu a{
+	font-size: 24px;
+	font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+	color: #ffffff;
+}.module_contenu{
+	padding: 5px 5px;
+	text-align: center;
+	border-bottom: 2px dotted #454545;
+}.module_contenu_block{overflow:hidden;width:100%;}
+
+.module_contenu a {}
+
+.module_contenu a:hover, .module_contenu a:active, .module_contenu a:focus {}
+
+.module_bottom {
+	margin-bottom: 10px;
+}.article_info{
+	color: #ffffff;
+	margin-bottom: 10px;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 12px;
+	text-align: center;
+}.article_info a{
+	color: #ffffff;
+}
+
+.article_info a:hover, .article_info a:active, .article_info a:focus {}.comment_normal,.comment_admin{
+	width: 100%;
+	border-bottom: 1px solid #ffffff;
+}.comment_admin{
+	background-color: #c5c5c6;
+}.commentnumber{
+	float: left;
+	width: 30px;
+	color: #aaa;
+	font-weight: bold;
+	font-size: 13px;
+	padding-left: 5px;
+	padding-top: 5px;
+	font-style: normal;
+	text-decoration: none;
+	font-variant: normal;
+	text-align: left;
+	font-family: Tahoma, Geneva, sans-serif;
+}
+
+.comment_admin .commentnumber {}.commentpseudo{float:left;font-weight:bold;padding-top:5px;}.commentpseudo a{font-weight:bold;}.commentpseudo a:hover,.commentpseudo a:active,.commentpseudo a:focus{font-weight:bold;font-style:normal;text-decoration:underline;font-variant:normal;}
+
+.comment_admin .commentpseudo {}
+
+.comment_admin .commentpseudo a {}
+
+.comment_admin .commentpseudo a:hover, .comment_admin .commentpseudo a:active, .comment_admin .commentpseudo a:focus {}.commentdate{
+	float: right;
+	font-size: 12px;
+	padding-top: 5px;
+	padding-right: 5px;
+	font-family: Tahoma, Geneva, sans-serif;
+	color: #999;
+}
+
+.comment_admin .commentdate {}.commentbody{padding:5px 5px 7px;}
+
+.comment_admin .commentbody {}.commentavatar{width:70px;float:right;padding-left:5px;}#menu_calendar{
+	width: 134px;
+	margin: 3px auto 0 auto;
+}#menu_calendar th{
+	width: 14%;
+	height: 20px;
+	vertical-align: middle;
+	font-weight: bold;
+	text-align: center;
+	font-style: normal;
+	text-decoration: none;
+	font-variant: normal;
+	color: #ffffff;
+}#menu_calendar td{width:14%;overflow:hidden;vertical-align:middle;height:20px;text-align:center;}#menu_calendar .menu_calendar_link{cursor:pointer;}#menu_calendar .menu_calendar_link:hover{border-top:2px solid #ddd;border-right:2px solid #ddd;border-bottom:2px solid #ddd;border-left:2px solid #ddd;}#menu_calendar td a{display:block;font-weight:bold;text-decoration:none;line-height:100%;font-style:normal;font-variant:normal;}
+
+#menu_calendar td a:hover {}#menu_calendar_month{text-align:center;}.menu_shoutbox{overflow:auto;height:200px;text-align:left;border-top:1px solid #ddd;border-right:1px solid #ddd;border-bottom:1px solid #ddd;border-left:1px solid #ddd;}.menu_shoutbox div{padding:3px 3px;}.menu_shoutbox hr{border:none;width:95%;height:1px;background-color:#ddd;margin:5px auto;}ul.twitter_list{list-style-type:square;padding-left:16px;margin:0;}ul.twitter_list li{border-bottom:1px dotted black;}#menu{
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	top: 430px;
+	left: 309px;
+}#menu li{
+	float: left;
+}* html #menu li{
+	float: none;
+	width: 1%;
+	display: inline;
+}#menu a{
+	display: block;
+	height: 20px;
+	width: 88px;
+	color: #fcfcfc;
+	font-style: normal;
+	font-variant: normal;
+	text-decoration: none;
+	font-weight: bold;
+	margin: 0px 1px 1px 100px;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 12px;
+	padding: 2px 20px;
+	text-align: center;
+}#menu a:hover{
+	color: #08c2f6;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 12px;
+}
+
+#menu ul {
+	width: 150px;
+
+}
+
+#menu ul a {
+	height: 20px;
+
+}
+
+#menu ul a:hover {}
+
+#footer a {}
+
+#footer a:hover, #footer a:active, #footer a:focus {}
+
+#background input[type=text], #background select, #background textarea {}
+
+#background input[type=text]:hover, #background select:hover, #background textarea:hover {}
+
+#background input[type=text]:focus, #background select:focus, #background textarea:focus {}
+
+#background button, #background input[type=button], #background input[type=submit] {}#background input[type=checkbox],#background input[type=radio]{border:none;background:white;}
+.chemin_forum {
+	margin-bottom: 10px;
+}
+.chemin_forum a {}
+.chemin_forum a:hover {}
+.forum-description {}
+.forum_table, .topic_table {
+	width: 100%;
+	border-spacing: 5px;
+}
+.forum_table th, .topic_table th {
+	font-weight: bold;
+	font-style: normal;
+	text-decoration: none;
+	font-variant: normal;
+	text-align: left;
+}
+.forum_table td, .topic_table td {}
+.forum_table td a, .topic_table td a {}
+.forum_table td a:hover, .topic_table td a:hover {}
+.forum_table_row0, .topic_table_row0 {}
+.forum_table_row1, .topic_table_row1 {}
+.post_table {
+	width: 100%;
+	border-spacing: 5px;
+	margin-bottom: 15px;
+	border-bottom: 1px solid #ddd;
+}
+.post_table_head {}
+.post_table_profile {
+	width: 100px;
+}
+.post_table_profile a {}
+.post_table_profile a:hover {}
+.post_table_msg {}
+.post_table_msg a {}
+.post_table_msg a:hover {}
+
+.module_menu_type_lastvisitors a img,.module_menu_type_lastvisitors a:link img  {
+ 
+opacity: 0.4;
+filter:alpha(opacity=40);
+-moz-opacity: 4.0;
+}
+
+.module_menu_type_lastvisitors a:hover img  {
+opacity: 1;
+filter:alpha(opacity=100);
+-moz-opacity: 1.0;
+}
